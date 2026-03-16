@@ -1,0 +1,5 @@
+122,ami,kha34,maijde,campus
+1,ami,kha23,campus,maijde
+12,min,2345a,c,a
+1,m,k23,cam,maij
+12,hasan,kmas,campus,maijdee
